@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module id="300000" version="2024100700">
+  <modulename>book</modulename>
+  <sectionid>305000</sectionid>
+  <sectionnumber>0</sectionnumber>
+  <idnumber></idnumber>
+  <added>1757670316</added>
+  <score>0</score>
+  <indent>0</indent>
+  <visible>1</visible>
+  <visibleoncoursepage>1</visibleoncoursepage>
+  <visibleold>1</visibleold>
+  <groupmode>0</groupmode>
+  <groupingid>0</groupingid>
+  <completion>0</completion>
+  <completiongradeitemnumber>$@NULL@$</completiongradeitemnumber>
+  <completionpassgrade>0</completionpassgrade>
+  <completionview>0</completionview>
+  <completionexpected>0</completionexpected>
+  <availability>$@NULL@$</availability>
+  <showdescription>0</showdescription>
+  <downloadcontent>1</downloadcontent>
+  <lang>$@NULL@$</lang>
+  <plugin_format_topicsactivitycards_module>
+  </plugin_format_topicsactivitycards_module>
+  <customfields>
+  </customfields>
+  <local_versioncontrol_repos>
+    <local_versioncontrol_repo id="">
+      <trackingtype>20</trackingtype>
+      <remote>git@github.com:andrewhancox/bookversioncontroldemo.git</remote>
+      <disklocation>/Users/andrewhancox/MoodleData/moodlefour5/phpu/local_versioncontrol/10/199003/</disklocation>
+      <local_versioncontrol_commits>
+      </local_versioncontrol_commits>
+    </local_versioncontrol_repo>
+  </local_versioncontrol_repos>
+  <tags>
+  </tags>
+</module>

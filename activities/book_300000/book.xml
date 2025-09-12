@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<activity id="260000" moduleid="300000" modulename="book" contextid="199003">
+  <book id="260000">
+    <name>Book 1</name>
+    <intro>Test book 1</intro>
+    <introformat>0</introformat>
+    <numbering>1</numbering>
+    <navstyle>1</navstyle>
+    <customtitles>0</customtitles>
+    <timecreated>1757670316</timecreated>
+    <timemodified>1757670316</timemodified>
+    <chapters>
+      <chapter id="261000">
+        <pagenum>1</pagenum>
+        <subchapter>0</subchapter>
+        <title>Chapter 1</title>
+        <content>Chapter 1 content</content>
+        <contentformat>0</contentformat>
+        <hidden>0</hidden>
+        <timemodified>1757670316</timemodified>
+        <importsrc></importsrc>
+      </chapter>
+      <chapter id="261001">
+        <pagenum>2</pagenum>
+        <subchapter>0</subchapter>
+        <title>Chapter 2</title>
+        <content>Chapter 2 content</content>
+        <contentformat>0</contentformat>
+        <hidden>0</hidden>
+        <timemodified>1757670316</timemodified>
+        <importsrc></importsrc>
+      </chapter>
+    </chapters>
+    <chaptertags>
+    </chaptertags>
+  </book>
+</activity>
